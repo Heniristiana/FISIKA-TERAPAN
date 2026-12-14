@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# MATLAB / Octave
+*.asv
+octave-workspace
+*.mex*
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Keluaran sementara LaTeX (jika makalah ditaruh di repo)
+*.aux
+*.log
+*.synctex.gz
